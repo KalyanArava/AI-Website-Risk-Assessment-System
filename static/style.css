@@ -1,0 +1,50 @@
+body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: Arial;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 60%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #238636;
+    color: white;
+    border: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #161b22;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.status {
+    padding: 10px;
+    background: green;
+    border-radius: 5px;
+    text-align: center;
+}
